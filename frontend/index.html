@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediksi Harga Kamera</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-container">
+    <div class="header">
+        <h1>📸 Camera Price Predictor</h1>
+        <p>Masukkan spesifikasi kamera untuk mendapatkan estimasi harga pasar.</p>
+    </div>
+
+    <form id="cameraForm">
+        <div class="form-group full-width">
+            <label for="Model">Nama Model Kamera</label>
+            <input type="text" id="Model" placeholder="Contoh: Canon EOS 5D Mark II" required>
+        </div>
+
+        <div class="grid-container">
+            <div class="form-group">
+                <label>Tahun Rilis</label>
+                <input type="number" id="Release_date" placeholder="2010" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Max Resolution (Pixels)</label>
+                <input type="number" id="Max_resolution" placeholder="5616" required>
+            </div>
+
+            <div class="form-group">
+                <label>Low Resolution (Pixels)</label>
+                <input type="number" id="Low_resolution" placeholder="2784" required>
+            </div>
+
+            <div class="form-group">
+                <label>Effective Pixels (MP)</label>
+                <input type="number" step="0.1" id="Effective_pixels" placeholder="21.0" required>
+            </div>
+
+            <div class="form-group">
+                <label>Zoom Wide (W)</label>
+                <input type="number" id="Zoom_wide" placeholder="24" required>
+            </div>
+
+            <div class="form-group">
+                <label>Zoom Tele (T)</label>
+                <input type="number" id="Zoom_tele" placeholder="105" required>
+            </div>
+
+            <div class="form-group">
+                <label>Dimensions (mm)</label>
+                <input type="number" id="Dimensions" placeholder="152" required>
+            </div>
+
+            <div class="form-group">
+                <label>Weight (inc. batteries)</label>
+                <input type="number" id="Weight" placeholder="850" required>
+            </div>
+        </div>
+
+        <button type="submit" id="btnPredict">Hitung Estimasi Harga</button>
+    </form>
+
+    <div id="resultArea" class="result-card" style="display: none;">
+        <span class="label-result">Estimasi Harga:</span>
+        <h2 id="priceValue">$0.00</h2>
+        <p id="confidenceValue" class="confidence-text">Rentang: $0 - $0</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
